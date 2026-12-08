@@ -1,0 +1,6 @@
+               Metric        Value
+0  Template Keypoints  1767.000000
+1     Query Keypoints  3491.000000
+2         Raw Matches  1029.000000
+3        Good Matches   708.000000
+4      Retention Rate     0.688047

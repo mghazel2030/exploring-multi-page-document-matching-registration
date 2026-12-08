@@ -1,0 +1,6 @@
+          Template  Score
+0   PATIENT INTAKE    708
+4    EQUIPMENT LOG    496
+3    BATCH RELEASE    468
+1  QUALITY CONTROL    455
+2    SAFETY REVIEW    435

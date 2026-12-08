@@ -1,0 +1,4 @@
+{'PATIENT_NAME': 'John Smith',
+ 'DATE_OF_BIRTH': '1985-05-14',
+ 'PATIENT_ID': 'P12345',
+ 'PHONE': '604-555-1234'}

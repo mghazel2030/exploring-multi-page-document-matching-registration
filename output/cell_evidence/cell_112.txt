@@ -1,0 +1,26 @@
+PATIENT INTAKE
+Patient ID
+
+R1001
+
+Date
+
+2026-12-08
+
+Clinician
+
+Alex Morgan
+
+Ward
+
+Site 1
+
+Status
+
+PASS
+
+Notes
+
+Reviewed
+CONTROLLED RECORD
+

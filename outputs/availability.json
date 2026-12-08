@@ -1,0 +1,5 @@
+{
+  "ORB": "available",
+  "SIFT": "available",
+  "SURF": "module 'cv2' has no attribute 'xfeatures2d'"
+}

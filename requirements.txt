@@ -1,0 +1,12 @@
+# Python 3.11 recommended; install Tesseract executable separately.
+# Do not install both OpenCV wheels. SURF requires a custom nonfree build.
+opencv-contrib-python>=4.8,<5
+numpy>=1.24,<3
+pandas>=2,<4
+matplotlib>=3.7,<4
+scipy>=1.10,<2
+Pillow>=10
+pytesseract>=0.3.10
+jupyterlab>=4
+nbformat>=5
+nbclient>=0.10

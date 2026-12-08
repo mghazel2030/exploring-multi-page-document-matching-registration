@@ -1,0 +1,1152 @@
+[
+  {
+    "id": "T0_S00",
+    "truth": 0,
+    "severity": 0.1,
+    "H": [
+      [
+        1.0030586356644322,
+        -0.0038336716225831242,
+        1.4129729976183647
+      ],
+      [
+        0.004053910434522178,
+        1.001640605563189,
+        -2.3903240663502983
+      ],
+      [
+        3.1463021160354516e-06,
+        -3.9912588909250845e-06,
+        1.0000139507021084
+      ]
+    ],
+    "text": "PATIENT INTAKE\nPatient ID\nR1001\nDate\n2026-12-08\nClinician\nAlex Morgan\nWard\nSite 1\nStatus\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T0_S01",
+    "truth": 0,
+    "severity": 0.2,
+    "H": [
+      [
+        1.0080947538632445,
+        0.009194199263629575,
+        -5.69171740634048
+      ],
+      [
+        -0.0036417148773325962,
+        1.0132924756612216,
+        -3.552058729270906
+      ],
+      [
+        -2.663667942751274e-06,
+        4.346463649466688e-06,
+        0.9999996293978296
+      ]
+    ],
+    "text": "PATIENT INTAKE\nPatient ID\nR1002\nDate\n2026-12-08\nClinician\nAlex Morgan\nWard\nSite 1\nStatus\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T0_S02",
+    "truth": 0,
+    "severity": 0.3,
+    "H": [
+      [
+        0.9997717677303707,
+        0.02575882810462925,
+        -15.430329786978408
+      ],
+      [
+        -0.033108252291284945,
+        1.0054447941295641,
+        3.0616062474231174
+      ],
+      [
+        -1.4238664986503591e-05,
+        -5.336788303160626e-06,
+        1.0002071603832077
+      ]
+    ],
+    "text": "PATIENT INTAKE\nPatient ID\nR1003\nDate\n2026-12-08\nClinician\nAlex Morgan\nWard\nSite 1\nStatus\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T0_S03",
+    "truth": 0,
+    "severity": 0.4,
+    "H": [
+      [
+        1.004504487703947,
+        0.056945059483761135,
+        -28.92249244270933
+      ],
+      [
+        -0.07287622085521905,
+        1.0161640345267446,
+        16.73635359331141
+      ],
+      [
+        -1.3912459542444293e-05,
+        -1.0039809585605863e-06,
+        1.000397489899089
+      ]
+    ],
+    "text": "PATIENT INTAKE\nPatient ID\nR1004\nDate\n2026-12-08\nClinician\nAlex Morgan\nWard\nSite 1\nStatus\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T0_S04",
+    "truth": 0,
+    "severity": 0.5,
+    "H": [
+      [
+        1.0088072322585777,
+        0.07342004656060941,
+        -42.782874048459554
+      ],
+      [
+        -0.08200128875012895,
+        1.0315980884687024,
+        15.645744869274449
+      ],
+      [
+        -3.346635168755789e-05,
+        1.7358159269503692e-05,
+        1.0016514198807709
+      ]
+    ],
+    "text": "PATIENT INTAKE\nPatient ID\nR1005\nDate\n2026-12-08\nClinician\nAlex Morgan\nWard\nSite 1\nStatus\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T0_S05",
+    "truth": 0,
+    "severity": 0.6,
+    "H": [
+      [
+        1.023747516757746,
+        0.03647409182478763,
+        -25.273852138333783
+      ],
+      [
+        -0.04724439474896679,
+        1.0311733802229668,
+        0.9365094530712242
+      ],
+      [
+        -2.7058197129979293e-05,
+        9.94602379058169e-06,
+        1.0006655736940449
+      ]
+    ],
+    "text": "PATIENT INTAKE\nPatient ID\nR1006\nDate\n2026-12-08\nClinician\nAlex Morgan\nWard\nSite 1\nStatus\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T0_S06",
+    "truth": 0,
+    "severity": 0.7,
+    "H": [
+      [
+        1.0529474655964013,
+        0.11659804725509891,
+        -61.29383555811669
+      ],
+      [
+        -0.10280532629825109,
+        1.0852555254575535,
+        15.620352941153314
+      ],
+      [
+        -4.273987696217716e-06,
+        5.4496242466236136e-05,
+        1.0007317986357127
+      ]
+    ],
+    "text": "PATIENT INTAKE\nPatient ID\nR1007\nDate\n2026-12-08\nClinician\nAlex Morgan\nWard\nSite 1\nStatus\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T0_S07",
+    "truth": 0,
+    "severity": 0.8,
+    "H": [
+      [
+        1.0059691541718723,
+        0.10685696400438163,
+        -55.580357992046885
+      ],
+      [
+        -0.11935561330340964,
+        1.055031027881693,
+        20.865617084197062
+      ],
+      [
+        -3.443909062015384e-05,
+        2.3574912041334865e-05,
+        1.0022667808723082
+      ]
+    ],
+    "text": "PATIENT INTAKE\nPatient ID\nR1008\nDate\n2026-12-08\nClinician\nAlex Morgan\nWard\nSite 1\nStatus\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T0_S08",
+    "truth": 0,
+    "severity": 0.9,
+    "H": [
+      [
+        1.0286486709544944,
+        0.12405248172065682,
+        -63.14929333255758
+      ],
+      [
+        -0.16773153824066175,
+        1.041872335615894,
+        39.26644424820849
+      ],
+      [
+        -1.4789352731593656e-05,
+        4.985929963682316e-06,
+        1.0010925674794626
+      ]
+    ],
+    "text": "PATIENT INTAKE\nPatient ID\nR1009\nDate\n2026-12-08\nClinician\nAlex Morgan\nWard\nSite 1\nStatus\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T0_S09",
+    "truth": 0,
+    "severity": 1.0,
+    "H": [
+      [
+        1.0380668150601702,
+        0.13580445056347998,
+        -75.24539080304615
+      ],
+      [
+        -0.1298637184835318,
+        1.0662644371116106,
+        10.135249583592216
+      ],
+      [
+        2.683640089393849e-05,
+        -9.004265364783679e-06,
+        0.9980463938413265
+      ]
+    ],
+    "text": "PATIENT INTAKE\nPatient ID\nR1010\nDate\n2026-12-08\nClinician\nAlex Morgan\nWard\nSite 1\nStatus\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T1_S00",
+    "truth": 1,
+    "severity": 0.1,
+    "H": [
+      [
+        1.0014483749380851,
+        -0.014913339955456571,
+        5.114531165619755
+      ],
+      [
+        0.013728445343893428,
+        0.999279552780554,
+        -6.986262036773953
+      ],
+      [
+        6.195674070643785e-07,
+        -6.085503906797662e-06,
+        1.0000460628424006
+      ]
+    ],
+    "text": "QUALITY CONTROL\nBatch ID\nR2001\nDate\n2026-12-08\nInspector\nAlex Morgan\nStation\nSite 2\nResult\nPASS\nComments\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T1_S01",
+    "truth": 1,
+    "severity": 0.2,
+    "H": [
+      [
+        1.0136275435771813,
+        -0.0031580730433420873,
+        0.7060256861543815
+      ],
+      [
+        0.006395391873126837,
+        1.0128464328181868,
+        -7.274187409887714
+      ],
+      [
+        9.293253431251065e-06,
+        -2.5520868957360184e-06,
+        1.000024604754501
+      ]
+    ],
+    "text": "QUALITY CONTROL\nBatch ID\nR2002\nDate\n2026-12-08\nInspector\nAlex Morgan\nStation\nSite 2\nResult\nPASS\nComments\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T1_S02",
+    "truth": 1,
+    "severity": 0.3,
+    "H": [
+      [
+        1.0125016804775753,
+        0.025053545641672927,
+        -18.400820147654343
+      ],
+      [
+        -0.03008198463403423,
+        1.016144007498223,
+        1.1382228898872022
+      ],
+      [
+        -1.6753195725491465e-05,
+        3.7212247663636477e-06,
+        1.000306871980811
+      ]
+    ],
+    "text": "QUALITY CONTROL\nBatch ID\nR2003\nDate\n2026-12-08\nInspector\nAlex Morgan\nStation\nSite 2\nResult\nPASS\nComments\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T1_S03",
+    "truth": 1,
+    "severity": 0.4,
+    "H": [
+      [
+        1.0083429100027357,
+        0.04136350045608224,
+        -24.13881088573074
+      ],
+      [
+        -0.04967804836422375,
+        0.9951037994298357,
+        6.734333782308722
+      ],
+      [
+        5.943006081195836e-06,
+        -3.5805428530246566e-05,
+        0.9996572608029418
+      ]
+    ],
+    "text": "QUALITY CONTROL\nBatch ID\nR2004\nDate\n2026-12-08\nInspector\nAlex Morgan\nStation\nSite 2\nResult\nPASS\nComments\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T1_S04",
+    "truth": 1,
+    "severity": 0.5,
+    "H": [
+      [
+        1.0275750232334198,
+        -0.017691033866303246,
+        2.1351974592676815
+      ],
+      [
+        0.017726467260968354,
+        1.039173556274139,
+        -18.9559976437535
+      ],
+      [
+        -1.3290890271184735e-06,
+        1.1382821928728182e-05,
+        0.9997896751916535
+      ]
+    ],
+    "text": "QUALITY CONTROL\nBatch ID\nR2005\nDate\n2026-12-08\nInspector\nAlex Morgan\nStation\nSite 2\nResult\nPASS\nComments\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T1_S05",
+    "truth": 1,
+    "severity": 0.6,
+    "H": [
+      [
+        1.0335729205254671,
+        -0.05507744495363044,
+        7.023352164205501
+      ],
+      [
+        0.043185346257956794,
+        1.0310508467363388,
+        -25.171008639025015
+      ],
+      [
+        -1.8000592494908517e-05,
+        2.0678679968005175e-05,
+        0.9993917437667987
+      ]
+    ],
+    "text": "QUALITY CONTROL\nBatch ID\nR2006\nDate\n2026-12-08\nInspector\nAlex Morgan\nStation\nSite 2\nResult\nPASS\nComments\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T1_S06",
+    "truth": 1,
+    "severity": 0.7,
+    "H": [
+      [
+        1.026137324046595,
+        -0.06292974950244949,
+        11.803214064440697
+      ],
+      [
+        0.028077059605721957,
+        1.0196883286328509,
+        -25.02452686161539
+      ],
+      [
+        -9.179928317360836e-06,
+        -1.2570105351499551e-05,
+        1.0002203199763988
+      ]
+    ],
+    "text": "QUALITY CONTROL\nBatch ID\nR2007\nDate\n2026-12-08\nInspector\nAlex Morgan\nStation\nSite 2\nResult\nPASS\nComments\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T1_S07",
+    "truth": 1,
+    "severity": 0.8,
+    "H": [
+      [
+        1.0101635488336695,
+        0.013808527300059773,
+        -23.05078171392196
+      ],
+      [
+        -0.03539112059664942,
+        0.9981309649701221,
+        -4.1772712912622305
+      ],
+      [
+        -4.359700486524014e-05,
+        -3.82791432320765e-05,
+        1.0011829398609784
+      ]
+    ],
+    "text": "QUALITY CONTROL\nBatch ID\nR2008\nDate\n2026-12-08\nInspector\nAlex Morgan\nStation\nSite 2\nResult\nPASS\nComments\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T1_S08",
+    "truth": 1,
+    "severity": 0.9,
+    "H": [
+      [
+        1.0236522819770133,
+        -0.0006140834414023468,
+        -14.5590458929095
+      ],
+      [
+        -0.018983786736508388,
+        0.9867640609505016,
+        -1.5509883461632492
+      ],
+      [
+        1.514437252700174e-06,
+        -4.007312279130663e-05,
+        1.0000524113648017
+      ]
+    ],
+    "text": "QUALITY CONTROL\nBatch ID\nR2009\nDate\n2026-12-08\nInspector\nAlex Morgan\nStation\nSite 2\nResult\nPASS\nComments\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T1_S09",
+    "truth": 1,
+    "severity": 1.0,
+    "H": [
+      [
+        1.054951394628021,
+        -0.0010417693154499289,
+        -20.40987157751677
+      ],
+      [
+        -0.017476571061839117,
+        1.0922596300626792,
+        -23.057387832569415
+      ],
+      [
+        -4.343629283667201e-05,
+        5.043094913732372e-05,
+        0.9997610537450461
+      ]
+    ],
+    "text": "QUALITY CONTROL\nBatch ID\nR2010\nDate\n2026-12-08\nInspector\nAlex Morgan\nStation\nSite 2\nResult\nPASS\nComments\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T2_S00",
+    "truth": 2,
+    "severity": 0.1,
+    "H": [
+      [
+        1.0038983080492287,
+        -0.0010116956459542957,
+        -1.4576191344493385
+      ],
+      [
+        -0.003025952676495304,
+        1.0018122716477456,
+        -0.8992658968292528
+      ],
+      [
+        -1.7836426326525464e-07,
+        -3.357131721431395e-06,
+        1.0000032873648206
+      ]
+    ],
+    "text": "SAFETY REVIEW\nIncident ID\nR3001\nDate\n2026-12-08\nReviewer\nAlex Morgan\nArea\nSite 3\nRisk\nPASS\nAction\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T2_S01",
+    "truth": 2,
+    "severity": 0.2,
+    "H": [
+      [
+        0.9992021463501722,
+        0.028914667210278727,
+        -14.59867430530675
+      ],
+      [
+        -0.03640727741811152,
+        1.0051779427523941,
+        7.6623358458271715
+      ],
+      [
+        -1.8089377495925174e-05,
+        1.237243530977978e-06,
+        1.0002767686341651
+      ]
+    ],
+    "text": "SAFETY REVIEW\nIncident ID\nR3002\nDate\n2026-12-08\nReviewer\nAlex Morgan\nArea\nSite 3\nRisk\nPASS\nAction\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T2_S02",
+    "truth": 2,
+    "severity": 0.3,
+    "H": [
+      [
+        1.0175983323312827,
+        0.046378903240033624,
+        -24.07506898296854
+      ],
+      [
+        -0.04219086649156606,
+        1.0147879572898308,
+        7.081057497368954
+      ],
+      [
+        1.3789342688095651e-05,
+        -2.996895054046754e-06,
+        0.9996520716604581
+      ]
+    ],
+    "text": "SAFETY REVIEW\nIncident ID\nR3003\nDate\n2026-12-08\nReviewer\nAlex Morgan\nArea\nSite 3\nRisk\nPASS\nAction\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T2_S03",
+    "truth": 2,
+    "severity": 0.4,
+    "H": [
+      [
+        1.0074691068712383,
+        -0.034899297935412736,
+        8.414755259562714
+      ],
+      [
+        0.021834921574548104,
+        1.0062108092055846,
+        -20.310457875246076
+      ],
+      [
+        -1.1559760117406735e-05,
+        -2.098726485208205e-05,
+        1.000338710606774
+      ]
+    ],
+    "text": "SAFETY REVIEW\nIncident ID\nR3004\nDate\n2026-12-08\nReviewer\nAlex Morgan\nArea\nSite 3\nRisk\nPASS\nAction\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T2_S04",
+    "truth": 2,
+    "severity": 0.5,
+    "H": [
+      [
+        1.0195119310725187,
+        -0.06041838906100114,
+        19.76008439623651
+      ],
+      [
+        0.04749628115346617,
+        1.0229139187176581,
+        -30.186635394504474
+      ],
+      [
+        -7.343448098227914e-06,
+        -1.2398518202966239e-05,
+        1.000246876924732
+      ]
+    ],
+    "text": "SAFETY REVIEW\nIncident ID\nR3005\nDate\n2026-12-08\nReviewer\nAlex Morgan\nArea\nSite 3\nRisk\nPASS\nAction\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T2_S05",
+    "truth": 2,
+    "severity": 0.6,
+    "H": [
+      [
+        1.0418707574312833,
+        0.07455857455098329,
+        -44.79413900144774
+      ],
+      [
+        -0.045676465328621456,
+        1.0464547362717271,
+        4.678323618940997
+      ],
+      [
+        2.3616068419862392e-05,
+        1.1785518675135446e-05,
+        0.9990107582046431
+      ]
+    ],
+    "text": "SAFETY REVIEW\nIncident ID\nR3006\nDate\n2026-12-08\nReviewer\nAlex Morgan\nArea\nSite 3\nRisk\nPASS\nAction\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T2_S06",
+    "truth": 2,
+    "severity": 0.7,
+    "H": [
+      [
+        1.0551163982748808,
+        0.07762831045449323,
+        -43.2421561105513
+      ],
+      [
+        -0.04832320808005802,
+        1.0590607566319465,
+        1.2755384970518815
+      ],
+      [
+        8.09646500326044e-06,
+        2.92565100468428e-05,
+        0.9996491674177742
+      ]
+    ],
+    "text": "SAFETY REVIEW\nIncident ID\nR3007\nDate\n2026-12-08\nReviewer\nAlex Morgan\nArea\nSite 3\nRisk\nPASS\nAction\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T2_S07",
+    "truth": 2,
+    "severity": 0.8,
+    "H": [
+      [
+        1.0385039590773495,
+        0.018011924966372217,
+        -22.0913477360409
+      ],
+      [
+        -0.0057717561477832,
+        1.0675625426415971,
+        -28.947648792925058
+      ],
+      [
+        8.571188280596283e-06,
+        -2.815096844847965e-06,
+        0.9998983687393067
+      ]
+    ],
+    "text": "SAFETY REVIEW\nIncident ID\nR3008\nDate\n2026-12-08\nReviewer\nAlex Morgan\nArea\nSite 3\nRisk\nPASS\nAction\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T2_S08",
+    "truth": 2,
+    "severity": 0.9,
+    "H": [
+      [
+        1.0574242298526435,
+        0.03643017804668773,
+        -32.10941501336013
+      ],
+      [
+        -0.01870034976887536,
+        1.0422377151393247,
+        -16.468233811024632
+      ],
+      [
+        1.5340950435060768e-05,
+        -1.7887127638744517e-05,
+        0.9998349918320016
+      ]
+    ],
+    "text": "SAFETY REVIEW\nIncident ID\nR3009\nDate\n2026-12-08\nReviewer\nAlex Morgan\nArea\nSite 3\nRisk\nPASS\nAction\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T2_S09",
+    "truth": 2,
+    "severity": 1.0,
+    "H": [
+      [
+        1.0340134365732911,
+        0.03240342821756337,
+        -35.7564057963022
+      ],
+      [
+        -0.03322421373445785,
+        1.0072612843815663,
+        -6.62773280500312
+      ],
+      [
+        1.877716984951099e-05,
+        -5.9259038449058935e-05,
+        0.9998122610220236
+      ]
+    ],
+    "text": "SAFETY REVIEW\nIncident ID\nR3010\nDate\n2026-12-08\nReviewer\nAlex Morgan\nArea\nSite 3\nRisk\nPASS\nAction\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T3_S00",
+    "truth": 3,
+    "severity": 0.1,
+    "H": [
+      [
+        1.0108764510380612,
+        0.015121540679215355,
+        -9.20654519753987
+      ],
+      [
+        -0.014636822889650708,
+        1.00896056786437,
+        3.551195134604022
+      ],
+      [
+        3.1109230206124343e-06,
+        5.084788305563269e-06,
+        0.9999887308655981
+      ]
+    ],
+    "text": "BATCH RELEASE\nLot ID\nR4001\nDate\n2026-12-08\nApprover\nAlex Morgan\nProduct\nSite 4\nDecision\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T3_S01",
+    "truth": 3,
+    "severity": 0.2,
+    "H": [
+      [
+        1.0082214392124136,
+        0.0030344037999203537,
+        -4.070019332773405
+      ],
+      [
+        -0.004259240005078561,
+        1.0131761201765863,
+        -3.014441021122392
+      ],
+      [
+        -4.606747916814956e-06,
+        2.115324057593425e-06,
+        1.0000122257641568
+      ]
+    ],
+    "text": "BATCH RELEASE\nLot ID\nR4002\nDate\n2026-12-08\nApprover\nAlex Morgan\nProduct\nSite 4\nDecision\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T3_S02",
+    "truth": 3,
+    "severity": 0.3,
+    "H": [
+      [
+        1.0085855763295688,
+        -0.018595155906709127,
+        5.172431396491343
+      ],
+      [
+        0.00818850233125911,
+        1.0127493336528157,
+        -7.7804144474886066
+      ],
+      [
+        -7.249018565311255e-06,
+        3.2674971893142334e-07,
+        0.9999613328516612
+      ]
+    ],
+    "text": "BATCH RELEASE\nLot ID\nR4003\nDate\n2026-12-08\nApprover\nAlex Morgan\nProduct\nSite 4\nDecision\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T3_S03",
+    "truth": 3,
+    "severity": 0.4,
+    "H": [
+      [
+        1.0339003985501916,
+        0.03531487885036036,
+        -27.562149973537625
+      ],
+      [
+        -0.03804779070052641,
+        1.0352010168017722,
+        -0.35078987518399013
+      ],
+      [
+        -6.178853388426026e-06,
+        1.9112939860405732e-05,
+        1.0001392685333268
+      ]
+    ],
+    "text": "BATCH RELEASE\nLot ID\nR4004\nDate\n2026-12-08\nApprover\nAlex Morgan\nProduct\nSite 4\nDecision\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T3_S04",
+    "truth": 3,
+    "severity": 0.5,
+    "H": [
+      [
+        1.0345236522208747,
+        -0.07880983674729133,
+        22.175379527896542
+      ],
+      [
+        0.07920810975697291,
+        1.0244765054323637,
+        -32.47331427830908
+      ],
+      [
+        7.471518794842079e-07,
+        -1.009238193400991e-06,
+        1.0000475938853448
+      ]
+    ],
+    "text": "BATCH RELEASE\nLot ID\nR4005\nDate\n2026-12-08\nApprover\nAlex Morgan\nProduct\nSite 4\nDecision\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T3_S05",
+    "truth": 3,
+    "severity": 0.6,
+    "H": [
+      [
+        1.026345760556605,
+        0.08073127491824798,
+        -39.13343979530423
+      ],
+      [
+        -0.08142918323355626,
+        1.0149279026456004,
+        12.022184065176004
+      ],
+      [
+        2.034080148041575e-05,
+        -1.77996615605532e-05,
+        0.9990550469194822
+      ]
+    ],
+    "text": "BATCH RELEASE\nLot ID\nR4006\nDate\n2026-12-08\nApprover\nAlex Morgan\nProduct\nSite 4\nDecision\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T3_S06",
+    "truth": 3,
+    "severity": 0.7,
+    "H": [
+      [
+        1.0426206089706431,
+        -0.06048860114227519,
+        7.666520638610703
+      ],
+      [
+        0.051802878786096636,
+        1.0277688033500187,
+        -30.893047468123918
+      ],
+      [
+        8.698403843678806e-06,
+        -6.7305572960466475e-06,
+        1.0002528562484423
+      ]
+    ],
+    "text": "BATCH RELEASE\nLot ID\nR4007\nDate\n2026-12-08\nApprover\nAlex Morgan\nProduct\nSite 4\nDecision\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T3_S07",
+    "truth": 3,
+    "severity": 0.8,
+    "H": [
+      [
+        1.0029017303544494,
+        -0.12221594175942027,
+        44.38184663555548
+      ],
+      [
+        0.1090756926145995,
+        0.9805677888576866,
+        -50.79996315541653
+      ],
+      [
+        -2.353429114710685e-05,
+        -5.8029340676713934e-05,
+        1.002366984086555
+      ]
+    ],
+    "text": "BATCH RELEASE\nLot ID\nR4008\nDate\n2026-12-08\nApprover\nAlex Morgan\nProduct\nSite 4\nDecision\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T3_S08",
+    "truth": 3,
+    "severity": 0.9,
+    "H": [
+      [
+        1.0663826797077012,
+        0.13319916649718497,
+        -69.93698077337031
+      ],
+      [
+        -0.13899693377501748,
+        1.0714954593082735,
+        26.820343883438973
+      ],
+      [
+        -9.305682545348191e-06,
+        4.34945019303491e-05,
+        1.0013364036221961
+      ]
+    ],
+    "text": "BATCH RELEASE\nLot ID\nR4009\nDate\n2026-12-08\nApprover\nAlex Morgan\nProduct\nSite 4\nDecision\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T3_S09",
+    "truth": 3,
+    "severity": 1.0,
+    "H": [
+      [
+        1.030135918858223,
+        0.1312463230465549,
+        -70.4388597999929
+      ],
+      [
+        -0.10104799651870906,
+        1.0368050574939698,
+        22.984423547184658
+      ],
+      [
+        -2.1161839204196707e-05,
+        3.718151986213257e-06,
+        1.0015452386276287
+      ]
+    ],
+    "text": "BATCH RELEASE\nLot ID\nR4010\nDate\n2026-12-08\nApprover\nAlex Morgan\nProduct\nSite 4\nDecision\nPASS\nNotes\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T4_S00",
+    "truth": 4,
+    "severity": 0.1,
+    "H": [
+      [
+        0.9989413699116031,
+        -0.009771442955208993,
+        2.4792292869763832
+      ],
+      [
+        0.006253165290096364,
+        0.998233885781431,
+        -3.866778060577686
+      ],
+      [
+        -5.687503799751985e-06,
+        -5.145991090896605e-06,
+        1.0000061131760327
+      ]
+    ],
+    "text": "EQUIPMENT LOG\nAsset ID\nR5001\nDate\n2026-12-08\nTechnician\nAlex Morgan\nLocation\nSite 5\nCondition\nPASS\nService\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T4_S01",
+    "truth": 4,
+    "severity": 0.2,
+    "H": [
+      [
+        1.0222200473682064,
+        0.0042304263820407305,
+        -4.141969201739235
+      ],
+      [
+        0.0034916783692729887,
+        1.0233688988461223,
+        -5.321420731240392
+      ],
+      [
+        1.6228038164148793e-05,
+        9.207970018577195e-06,
+        0.9998868394013058
+      ]
+    ],
+    "text": "EQUIPMENT LOG\nAsset ID\nR5002\nDate\n2026-12-08\nTechnician\nAlex Morgan\nLocation\nSite 5\nCondition\nPASS\nService\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T4_S02",
+    "truth": 4,
+    "severity": 0.3,
+    "H": [
+      [
+        0.9989737701632933,
+        0.010725119932799496,
+        -6.0861638006640115
+      ],
+      [
+        -0.016731050157299775,
+        1.0116548624171589,
+        -0.796299817608112
+      ],
+      [
+        -1.871232203414311e-05,
+        4.208818804560425e-06,
+        1.0001100886278047
+      ]
+    ],
+    "text": "EQUIPMENT LOG\nAsset ID\nR5003\nDate\n2026-12-08\nTechnician\nAlex Morgan\nLocation\nSite 5\nCondition\nPASS\nService\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T4_S03",
+    "truth": 4,
+    "severity": 0.4,
+    "H": [
+      [
+        1.0174498778978902,
+        0.0403002678665762,
+        -22.607808012405346
+      ],
+      [
+        -0.03860228719067604,
+        1.019869983334398,
+        8.164618410210783
+      ],
+      [
+        -1.588553502067803e-05,
+        1.401936951275424e-05,
+        1.0004577705674407
+      ]
+    ],
+    "text": "EQUIPMENT LOG\nAsset ID\nR5004\nDate\n2026-12-08\nTechnician\nAlex Morgan\nLocation\nSite 5\nCondition\nPASS\nService\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T4_S04",
+    "truth": 4,
+    "severity": 0.5,
+    "H": [
+      [
+        1.018185767296902,
+        0.025329704345932735,
+        -15.434455658111894
+      ],
+      [
+        -0.02037560096610921,
+        1.0441104194798152,
+        -10.923207540252765
+      ],
+      [
+        -1.196937618590785e-05,
+        1.5471975145988827e-05,
+        1.0000118795995674
+      ]
+    ],
+    "text": "EQUIPMENT LOG\nAsset ID\nR5005\nDate\n2026-12-08\nTechnician\nAlex Morgan\nLocation\nSite 5\nCondition\nPASS\nService\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T4_S05",
+    "truth": 4,
+    "severity": 0.6,
+    "H": [
+      [
+        1.0143446344968339,
+        0.08056483029966591,
+        -48.18932276751218
+      ],
+      [
+        -0.1069425208217049,
+        1.0086451318474206,
+        22.405100906161493
+      ],
+      [
+        -3.8941070026342274e-05,
+        -9.403843119072389e-06,
+        1.0017425147890113
+      ]
+    ],
+    "text": "EQUIPMENT LOG\nAsset ID\nR5006\nDate\n2026-12-08\nTechnician\nAlex Morgan\nLocation\nSite 5\nCondition\nPASS\nService\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T4_S06",
+    "truth": 4,
+    "severity": 0.7,
+    "H": [
+      [
+        1.0601469627261322,
+        -0.019052151162980046,
+        -13.925940214029406
+      ],
+      [
+        0.020372533847508336,
+        1.0351108204654556,
+        -30.20584801663796
+      ],
+      [
+        2.3540439692069915e-06,
+        -1.2528017865030833e-05,
+        1.0003300709068814
+      ]
+    ],
+    "text": "EQUIPMENT LOG\nAsset ID\nR5007\nDate\n2026-12-08\nTechnician\nAlex Morgan\nLocation\nSite 5\nCondition\nPASS\nService\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T4_S07",
+    "truth": 4,
+    "severity": 0.8,
+    "H": [
+      [
+        1.0897616178220204,
+        0.05921978642839794,
+        -39.735740724257084
+      ],
+      [
+        -0.02476813282658884,
+        1.1008441533626379,
+        -4.512322408952934
+      ],
+      [
+        1.8504009974389266e-05,
+        6.421129728846023e-05,
+        0.9990147407998492
+      ]
+    ],
+    "text": "EQUIPMENT LOG\nAsset ID\nR5008\nDate\n2026-12-08\nTechnician\nAlex Morgan\nLocation\nSite 5\nCondition\nPASS\nService\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T4_S08",
+    "truth": 4,
+    "severity": 0.9,
+    "H": [
+      [
+        1.0402031655070882,
+        -0.006628614556715059,
+        -15.819586016345399
+      ],
+      [
+        -0.0077031478654862465,
+        1.0777674880626724,
+        -16.94940814505938
+      ],
+      [
+        -4.125000885895505e-05,
+        4.6926320370274774e-05,
+        0.9998883828184616
+      ]
+    ],
+    "text": "EQUIPMENT LOG\nAsset ID\nR5009\nDate\n2026-12-08\nTechnician\nAlex Morgan\nLocation\nSite 5\nCondition\nPASS\nService\nReviewed\nCONTROLLED RECORD"
+  },
+  {
+    "id": "T4_S09",
+    "truth": 4,
+    "severity": 1.0,
+    "H": [
+      [
+        1.0776257792170572,
+        0.12900782307110795,
+        -78.95586711172206
+      ],
+      [
+        -0.10210854028821631,
+        1.0855205709632232,
+        7.022834702835561
+      ],
+      [
+        1.249381344333747e-05,
+        3.352222614550883e-05,
+        0.9990712224768713
+      ]
+    ],
+    "text": "EQUIPMENT LOG\nAsset ID\nR5010\nDate\n2026-12-08\nTechnician\nAlex Morgan\nLocation\nSite 5\nCondition\nPASS\nService\nReviewed\nCONTROLLED RECORD"
+  }
+]

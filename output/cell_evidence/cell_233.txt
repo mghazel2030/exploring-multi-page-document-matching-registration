@@ -1,0 +1,4 @@
+  Algorithm  Keypoints  GoodMatches  InlierRatio
+0       ORB       1767          708     0.887006
+1      SIFT        404          230     0.895652
+SURF: not measured

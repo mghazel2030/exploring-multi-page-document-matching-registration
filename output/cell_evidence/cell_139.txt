@@ -1,0 +1,5 @@
+PATIENT NAME: John Smith
+DATE OF BIRTH: 1985-05-14
+PATIENT ID: P12345
+PHONE: 604-555-1234
+Illustrative text only; not measured OCR.

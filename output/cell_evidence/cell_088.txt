@@ -1,0 +1,4 @@
+
+Registration Metrics
+MSE: 315.9597
+MAE: 5.8422

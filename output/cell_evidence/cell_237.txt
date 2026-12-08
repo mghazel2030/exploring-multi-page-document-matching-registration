@@ -1,0 +1,11 @@
+        correct  coverage  ...  matching_seconds  inlier_ratio
+method                     ...                                
+ORB         1.0       1.0  ...          0.054000      0.879593
+SIFT        1.0       1.0  ...          0.241127      0.732675
+
+[2 rows x 7 columns]
+{
+  "ORB": "available",
+  "SIFT": "available",
+  "SURF": "module 'cv2' has no attribute 'xfeatures2d'"
+}
